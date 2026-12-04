@@ -9,9 +9,9 @@ html[data-theme=light]{
  --bg:#f4f3ee; --panel:#ffffff; --panel2:#eef0ea; --ink:#1c2126; --muted:#5d665e;
  --line:#d8dcd2; --accent:#6d9e00; --accent-ink:#ffffff; --danger:#c2372b;
 }
-body{background:var(--bg);color:var(--ink);font:14px/1.5 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;padding:18px 14px 60px}
+body{background:var(--bg);color:var(--ink);font:14px/1.5 Geist,system-ui,-apple-system,sans-serif;padding:18px 14px 60px}
 .wrap{max-width:980px;margin:0 auto}
-h1{font-family:Georgia,'Times New Roman',serif;font-size:26px;letter-spacing:.2px}
+h1{font-family:Geist,system-ui,-apple-system,sans-serif;font-size:26px;letter-spacing:.2px}
 h1 .dot{color:var(--accent)}
 .pitch{color:var(--muted);margin:4px 0 14px}
 header.top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
@@ -26,7 +26,7 @@ button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:14px 0}
 .stat{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
 .stat .k{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
-.stat .v{font-family:Georgia,serif;font-size:20px;margin-top:2px}
+.stat .v{font-family:Geist,system-ui,-apple-system,sans-serif;font-size:20px;margin-top:2px}
 canvas{width:100%;display:block;background:var(--panel);border:1px solid var(--line);border-radius:8px}
 table{border-collapse:collapse;width:100%;font-size:13px;margin-top:10px}
 th,td{text-align:right;padding:5px 8px;border-bottom:1px solid var(--line)}
@@ -40,7 +40,7 @@ footer{margin-top:26px;font-size:12px;color:var(--muted);border-top:1px solid va
 a{color:var(--accent)}
 </style>
 <script>if(localStorage.theme)document.documentElement.dataset.theme=localStorage.theme</script>
-<title>Option Pricer</title></head>
+<title>Option Pricer</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400..700&display=swap" rel="stylesheet"></head>
 <body><div class="wrap">
 <header class="top"><div><h1>Option Pricer<span class="dot">.</span></h1><p class="pitch">Black-Scholes closed form vs a Monte Carlo engine, converging live. Greeks included.</p></div>
 <button class="ghost" onclick="toggleTheme()">Theme</button></header>
